@@ -1,0 +1,109 @@
+/**
+ * Estilos dos shortcodes [servicos], [depoimentos] e [dados_contato].
+ *
+ * Usa os tokens de cor/espaçamento definidos no theme.json do tema ativo
+ * (var(--wp--preset--*)) com um valor de fallback, para se adaptar
+ * automaticamente a qualquer tema de bloco sem precisar de CSS próprio
+ * no tema.
+ */
+
+.ct-grid {
+	display: grid;
+	gap: var(--wp--preset--spacing--50, 1.5rem);
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	margin: var(--wp--preset--spacing--70, 2.5rem) 0;
+}
+
+.ct-card {
+	background: var(--wp--preset--color--white, #ffffff);
+	border: 1px solid var(--wp--preset--color--rule, #e1e8e3);
+	border-radius: 0.75rem;
+	overflow: hidden;
+	padding: var(--wp--preset--spacing--50, 1.5rem);
+}
+
+.ct-card__thumb {
+	border-radius: 0.5rem;
+	margin-bottom: var(--wp--preset--spacing--40, 1rem);
+}
+
+.ct-card__thumb img {
+	display: block;
+	height: auto;
+	max-width: 100%;
+}
+
+.ct-card__title {
+	color: var(--wp--preset--color--heading-text, #1f2a24);
+	font-size: 1.125rem;
+	margin: 0 0 var(--wp--preset--spacing--20, 0.5rem);
+}
+
+.ct-card__body {
+	color: var(--wp--preset--color--paragraph-text, #5c6b63);
+}
+
+.ct-testimonial {
+	background: var(--wp--preset--color--background-light, #ffffff);
+	border: 1px solid var(--wp--preset--color--rule, #e1e8e3);
+	border-radius: 0.75rem;
+	padding: var(--wp--preset--spacing--50, 1.5rem);
+}
+
+.ct-testimonial__quote {
+	color: var(--wp--preset--color--paragraph-text, #1f2a24);
+	font-style: italic;
+	margin: 0 0 var(--wp--preset--spacing--40, 1rem);
+}
+
+.ct-testimonial__author {
+	align-items: center;
+	color: var(--wp--preset--color--heading-text, #1f2a24);
+	display: flex;
+	gap: var(--wp--preset--spacing--20, 0.5rem);
+}
+
+.ct-testimonial__avatar {
+	border-radius: 50%;
+	height: 48px;
+	object-fit: cover;
+	width: 48px;
+}
+
+.ct-testimonial__rating {
+	color: var(--wp--preset--color--primary, #3f7d5c);
+	letter-spacing: 0.1em;
+}
+
+.ct-contact {
+	background: var(--wp--preset--color--background-light, #f4f7f5);
+	border-radius: 0.75rem;
+	padding: var(--wp--preset--spacing--60, 2rem);
+}
+
+.ct-contact dl {
+	display: grid;
+	gap: var(--wp--preset--spacing--20, 0.5rem) var(--wp--preset--spacing--50, 1.5rem);
+	grid-template-columns: auto 1fr;
+	margin: 0;
+}
+
+.ct-contact dt {
+	color: var(--wp--preset--color--muted-text, #5c6b63);
+	font-weight: 600;
+}
+
+.ct-contact dd {
+	color: var(--wp--preset--color--paragraph-text, inherit);
+	margin: 0;
+}
+
+.ct-contact a {
+	color: var(--wp--preset--color--primary, #3f7d5c);
+}
+
+@media (max-width: 600px) {
+	.ct-contact dl {
+		grid-template-columns: 1fr;
+	}
+}
